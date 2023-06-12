@@ -4,23 +4,26 @@ version: 0.0.1
 homepage: https://github.com/lakshmanaprabhu/image_story_editor
 
 environment:
-  sdk: '>=2.19.0 <3.0.0'
+  sdk: ">=2.19.0 <3.0.0"
   flutter: ">=1.17.0"
 
 dependencies:
   flutter:
     sdk: flutter
+  flutter_svg: ^2.0.4
+  get: ^4.6.5
+  image_crop_plus: ^0.6.1
+  path_provider: ^2.0.12
+  perfect_freehand: ^1.0.4
 
 dev_dependencies:
+  flutter_lints: ^2.0.0
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
-
 # The following section is specific to Flutter packages.
 flutter:
-
   assets:
     - assets/icons/
