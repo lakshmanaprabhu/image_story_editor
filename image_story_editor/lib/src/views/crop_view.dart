@@ -47,9 +47,10 @@ class _CropViewState extends State<CropView> {
                       width: MediaQuery.of(context).size.height * 0.80),
                   child: Crop(
                     alwaysShowGrid: true,
-                    image: FileImage(widget.image),
+                    image: FileImage(imageToCrop),
                     key: cropKey,
                   ),
+                  // child: Image.file(imageToCrop),
                 ),
               )),
         ),
@@ -74,6 +75,18 @@ class _CropViewState extends State<CropView> {
                 alignment: Alignment.centerLeft,
                 child: const Text("Cancel",
                     style: TextStyle(color: Colors.white)))),
+        // buildIcon(
+        //   icon: Icons.crop,
+        //   onTap: () async {
+        //     imageToCrop = await Navigator.push(
+        //       context,
+        //       MaterialPageRoute(
+        //         builder: (context) => ImageCropper(image: imageToCrop),
+        //       ),
+        //     );
+        //     setState(() {});
+        //   },
+        // ),
         buildIcon(
             icon: Icons.rotate_90_degrees_ccw,
             onTap: () {
