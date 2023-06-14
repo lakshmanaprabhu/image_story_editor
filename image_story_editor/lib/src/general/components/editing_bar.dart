@@ -5,10 +5,10 @@ import 'package:get/get.dart';
 
 import '../../../image_story_editor.dart';
 import '../../controller/utils.dart';
+import '../../models/editing_mode.dart';
 import '../../views/crop_view.dart';
 import '../constants.dart';
 import 'icon_widget.dart';
-import 'undo.dart';
 
 /// The top editing bar containing crop, graphics (Stickers/Emojie), text and Painting
 editingBar({required BuildContext context, required File file}) {
@@ -19,10 +19,11 @@ editingBar({required BuildContext context, required File file}) {
     child: Row(
       children: [
         buildIcon(
-            onTap: () async {
-              Navigator.popUntil(context, (route) => route.isFirst);
-            },
-            icon: Icons.close),
+          onTap: () async {
+            Navigator.popUntil(context, (route) => route.isFirst);
+          },
+          icon: Icons.close,
+        ),
         const Spacer(),
         Get.find<StoryEditorController>().editableItemInfo.isNotEmpty
             ? undo(onTap: () {
@@ -52,12 +53,18 @@ editingBar({required BuildContext context, required File file}) {
         //     onTap: () => Get.find<StoryEditorController>().editingModeSelected =
         //         EDITINGMODE.TEXT),
         // const SizedBox(width: 16.0),
-        // buildIcon(
-        //     icon: Icons.edit,
-        //     onTap: () {
-        //       Get.find<StoryEditorController>().editingModeSelected =
-        //           EDITINGMODE.DRAWING;
-        //     })
+        buildIcon(
+          icon: Icons.edit,
+          onTap: () {
+            Get.find<StoryEditorController>().editingModeSelected =
+                EDITINGMODE.DRAWING;
+          },
+        ),
+        const SizedBox(width: 16.0),
+        buildIcon(
+          icon: Icons.check,
+          onTap: () {},
+        )
       ],
     ),
   );

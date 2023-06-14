@@ -56,11 +56,6 @@ class StoryEditorController extends GetxController {
     }
   }
 
-  /// Caption of the image
-  final Rx<String> _caption = "".obs;
-  String get caption => _caption.value;
-  set caption(String newCaption) => _caption.value = newCaption;
-
   /// Status if the EditableItem is in Deletion Zone
   final Rx<bool> _isDeletionEligible = false.obs;
   bool get isDeletionEligible => _isDeletionEligible.value;

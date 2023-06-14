@@ -30,12 +30,11 @@ class _StoryEditorViewState extends State<StoryEditorView> {
                                 context: context, file: widget.file),
                           )
                         : BackgroundImage(context: context, file: widget.file),
-                    // controller.editingModeSelected == EDITINGMODE.DRAWING
-                    //     ? const PaintView(shouldShowControls: true)
-                    //     : controller.editingModeSelected == EDITINGMODE.TEXT
-                    //         ? const TextView()
-                    // :
-                    BasicView(file: widget.file)
+                    controller.editingModeSelected == EDITINGMODE.DRAWING
+                        ? const ScribbleView(shouldShowControls: true)
+                        //     : controller.editingModeSelected == EDITINGMODE.TEXT
+                        //         ? const TextView()
+                        : BasicView(file: widget.file)
                   ],
                 ),
               )

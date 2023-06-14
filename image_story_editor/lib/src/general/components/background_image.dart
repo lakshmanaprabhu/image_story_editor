@@ -3,6 +3,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
+import 'package:image_story_editor/src/views/scribble_view.dart';
 
 import '../../../image_story_editor.dart';
 import '../../controller/utils.dart';
@@ -140,10 +141,10 @@ class _BackgroundImageState extends State<BackgroundImage>
 
                   //Paint Layer
                   //To Avoid Duplication of Painting Lines
-                  // Visibility(
-                  //     visible: !(controller.editingModeSelected ==
-                  //         EDITINGMODE.DRAWING),
-                  //     child: const PaintView(shouldShowControls: false)),
+                  Visibility(
+                      visible: !(controller.editingModeSelected ==
+                          EDITINGMODE.DRAWING),
+                      child: const ScribbleView(shouldShowControls: false)),
 
                   //Graphic Layer
                   //Comprises of Stickers and Texts
@@ -301,19 +302,21 @@ class _BackgroundImageState extends State<BackgroundImage>
                                       matrixInfo: matrix4);
                                 },
                                 child: ScaleTransition(
-                                    scale: currentTransformingWidget == j
-                                        ? animation
-                                        : Tween<double>(begin: 1.0, end: 1.0)
-                                            .animate(CurvedAnimation(
-                                                parent: animationController,
-                                                curve: Curves.easeInOut)),
-                                    child: SvgPicture.string(
-                                      controller.editableItemInfo
-                                          .elementAt(j)!
-                                          .shapeSvg!,
-                                      height: 100,
-                                      fit: BoxFit.fitWidth,
-                                    ))),
+                                  scale: currentTransformingWidget == j
+                                      ? animation
+                                      : Tween<double>(begin: 1.0, end: 1.0)
+                                          .animate(CurvedAnimation(
+                                              parent: animationController,
+                                              curve: Curves.easeInOut)),
+                                  child: SvgPicture.string(
+                                    controller.editableItemInfo
+                                        .elementAt(j)!
+                                        .shapeSvg!,
+                                    height: 100,
+                                    fit: BoxFit.fitWidth,
+                                  ),
+                                ),
+                              ),
                 ],
               ))),
     );
