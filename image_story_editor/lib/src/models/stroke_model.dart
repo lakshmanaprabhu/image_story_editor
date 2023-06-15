@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:image_story_editor/src/models/stroke_options_model.dart';
 import 'package:perfect_freehand/perfect_freehand.dart';
+
+import 'stroke_options_model.dart';
 
 class Stroke {
   final List<Point> points;

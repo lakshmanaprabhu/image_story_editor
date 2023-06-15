@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:image_story_editor/src/models/stroke_type.dart';
+
+import 'stroke_type.dart';
 
 class StrokeOptions {
   /// The base size (diameter) of the stroke.

@@ -1,7 +1,4 @@
-import 'package:flutter/material.dart';
-
-import '../constants.dart';
-import 'icon_widget.dart';
+part of image_story_editor;
 
 ///allows to delete graphic (Sticker/Emojie) by dragging to top left corner
 deletionBar({required BuildContext context}) {

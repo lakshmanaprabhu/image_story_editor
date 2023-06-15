@@ -1,6 +1,4 @@
-import 'package:flutter/material.dart';
-
-import '../constants.dart';
+part of image_story_editor;
 
 buildIcon({
   required IconData icon,
@@ -22,6 +20,7 @@ undo({Function? onTap}) => IconButton(
       }),
       icon: Image.asset(
         'assets/icons/undo.png',
+        package: 'image_story_editor',
         fit: BoxFit.fitHeight,
       ),
     );

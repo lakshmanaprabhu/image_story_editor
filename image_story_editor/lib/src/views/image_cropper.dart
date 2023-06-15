@@ -1,9 +1,4 @@
-import 'dart:io';
-
-import 'package:extended_image/extended_image.dart';
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:image_editor/image_editor.dart' as image_editor;
+part of image_story_editor;
 
 /// Crop given image with various aspect ratios
 class ImageCropper extends StatefulWidget {

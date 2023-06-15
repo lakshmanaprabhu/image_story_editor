@@ -1,8 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:hsv_color_pickers/hsv_color_pickers.dart';
-
-import '../../../image_story_editor.dart';
+part of image_story_editor;
 
 class ColorPickerSlider extends StatefulWidget {
   const ColorPickerSlider({Key? key}) : super(key: key);

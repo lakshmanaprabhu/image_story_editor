@@ -1,13 +1,4 @@
-import 'dart:io';
-import 'dart:math' as math;
-
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:image_crop_plus/image_crop_plus.dart';
-
-import '../../image_story_editor.dart';
-import '../controller/utils.dart';
-import '../general/components/icon_widget.dart';
+part of image_story_editor;
 
 //Allows to crop image
 class CropView extends StatefulWidget {

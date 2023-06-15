@@ -1,14 +1,4 @@
-import 'dart:io';
-
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-
-import '../../../image_story_editor.dart';
-import '../../controller/utils.dart';
-import '../../models/editing_mode.dart';
-import '../../views/crop_view.dart';
-import '../constants.dart';
-import 'icon_widget.dart';
+part of image_story_editor;
 
 /// The top editing bar containing crop, graphics (Stickers/Emojie), text and Painting
 editingBar({required BuildContext context, required File file}) {

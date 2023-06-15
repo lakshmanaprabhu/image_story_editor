@@ -1,18 +1,4 @@
-import 'dart:io';
-
-import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
-import 'package:get/get.dart';
-import 'package:image_story_editor/src/views/scribble_view.dart';
-
-import '../../../image_story_editor.dart';
-import '../../controller/utils.dart';
-import '../../models/editable_item_type.dart';
-import '../../models/editing_mode.dart';
-import '../../models/graphic_info.dart';
-import '../constants.dart';
-import 'text_dialog.dart';
-import 'transformable_widget.dart';
+part of image_story_editor;
 
 class BackgroundImage extends StatefulWidget {
   final BuildContext? context;

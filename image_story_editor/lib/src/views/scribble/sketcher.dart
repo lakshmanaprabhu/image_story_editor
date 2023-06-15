@@ -1,11 +1,4 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:perfect_freehand/perfect_freehand.dart';
-
-import '../../../image_story_editor.dart';
-import '../../models/editing_mode.dart';
-import '../../models/graphic_info.dart';
-import '../../models/paint_info.dart';
+part of image_story_editor;
 
 class Sketcher extends CustomPainter {
   final EDITINGMODE editingmode;

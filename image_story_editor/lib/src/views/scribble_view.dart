@@ -1,18 +1,4 @@
-import 'dart:async';
-import 'dart:ui';
-
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:image_story_editor/src/views/scribble/sketcher.dart';
-import 'package:perfect_freehand/perfect_freehand.dart';
-
-import '../../image_story_editor.dart';
-import '../general/components/color_picker_slider.dart';
-import '../general/components/icon_widget.dart';
-import '../models/editing_mode.dart';
-import '../models/paint_info.dart';
-import '../models/stroke_model.dart';
-import '../models/stroke_options_model.dart';
+part of image_story_editor;
 
 List<Stroke> lines = <Stroke>[];
 Stroke? line;
@@ -114,6 +100,7 @@ class _ScribbleViewState extends State<ScribbleView> {
                     },
                     child: Image.asset(
                       'assets/icons/draw$i.png',
+                      package: 'image_story_editor',
                       fit: BoxFit.fitHeight,
                     ),
                   ),
