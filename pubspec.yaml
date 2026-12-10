@@ -1,0 +1,43 @@
+name: image_story_editor
+description: A story-style photo editor screen. Crop, rotate, draw, erase and
+  add text on an image, with undo, and get the result as PNG bytes.
+version: 0.1.0
+homepage: https://github.com/lakshmanaprabhu/image_story_editor
+repository: https://github.com/lakshmanaprabhu/image_story_editor
+issue_tracker: https://github.com/lakshmanaprabhu/image_story_editor/issues
+topics:
+  - image-editor
+  - photo-editor
+  - drawing
+  - crop
+  - story
+
+environment:
+  sdk: ^3.8.0
+  flutter: '>=3.32.0'
+
+dependencies:
+  crop_image: ^1.0.17
+  flutter:
+    sdk: flutter
+  flutter_painter: ^2.1.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+screenshots:
+  - description: Drawing, adding text and cropping a photo, then the exported result.
+    path: screenshots/demo.gif
+  - description: Drawing with the colour slider, brush sizes and eraser.
+    path: screenshots/1_draw.webp
+  - description: Adding text in any colour.
+    path: screenshots/2_text.webp
+  - description: Cropping to a fixed aspect ratio, with rotation.
+    path: screenshots/3_crop.webp
+  - description: The edited image, returned to the app as PNG bytes.
+    path: screenshots/4_result.webp
